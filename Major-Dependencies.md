@@ -1,4 +1,5 @@
 * Spring Framework
+* Spring Security
 * Hibernate
 * JAX-RS
 * JAX-WS
