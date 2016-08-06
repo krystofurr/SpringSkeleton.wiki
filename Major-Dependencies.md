@@ -1,4 +1,5 @@
-* Spring Framework
+* Spring Core Framework
+* Spring MVC Web
 * Spring Security
 * Thymeleaf
 * Hibernate
