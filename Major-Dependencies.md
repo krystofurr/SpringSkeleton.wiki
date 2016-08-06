@@ -7,4 +7,5 @@
 * JAX-WS
 * SpringFox
 * Java Mail
+* Spring Test
 * JUnit
